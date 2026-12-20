@@ -1,0 +1,12 @@
+mode: paper
+exchange: gate
+timeframe: 1d
+strategy: donchian_trend
+balance: 10000
+fee: 0.001
+slippage: 0.0005
+risk: 0.01
+position_cap: 0.25
+max_positions: 4
+exposure: 0.80
+drawdown: 0.15
